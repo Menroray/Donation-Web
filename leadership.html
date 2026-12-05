@@ -17,17 +17,17 @@
   <div class="wrap bar">
     <a class="brand" href="index.html" aria-label="We Feel Your Pain Global Foundation — home"><img src="assets/img/logo.png" alt="We Feel Your Pain Global Foundation logo"></a>
     <nav class="main-nav" id="mainNav" aria-label="Primary">
-      <a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a class="btn btn-gold nav-donate" href="donate.html">Donate</a><a href="impact.html">Impact Programs</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
-      <div class="nav-more-mobile"><span class="lbl">More</span><a href="administration.html">Administration</a><a href="volunteer.html">Volunteer</a><a href="donation.html">Donation</a></div>
+      <a href="index.html">Home</a><a href="about.html">About</a><a class="btn btn-gold nav-donate" href="donate.html">Donate</a><a href="impact.html">Impact Programs</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
+      <div class="nav-more-mobile"><span class="lbl">More</span><a href="administration.html">Administration</a><a href="leadership.html" aria-current="page">Leadership &amp; Governance</a><a href="volunteer.html">Volunteer</a><a href="donation.html">Donation</a></div>
     </nav>
     <div class="bar-actions">
       <div class="menu-wrap">
-        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuPanel" aria-haspopup="true">
+        <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">
           <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="t">Menu</span>
         </button>
-        <div class="menu-panel" id="menuPanel"><a href="administration.html"><strong>Administration</strong><small>National Secretariat and administrative structure</small></a><a href="volunteer.html"><strong>Volunteer</strong><small>Engagement and ways to get involved</small></a><a href="donation.html"><strong>Donation</strong><small>Donation details and records</small></a></div>
+        <nav class="menu-panel" id="menuPanel" aria-label="More pages"><a href="administration.html"><strong>Administration</strong><small>National Secretariat and administrative structure</small></a><a href="leadership.html" aria-current="page"><strong>Leadership &amp; Governance</strong><small>Foundation leadership and governance</small></a><a href="volunteer.html"><strong>Volunteer</strong><small>Engagement and ways to get involved</small></a><a href="donation.html"><strong>Donation</strong><small>Donation details and records</small></a></nav>
       </div>
-      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Open navigation">
+      <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Open navigation">
         <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
       </button>
     </div>
@@ -48,10 +48,16 @@
       <h2>The people leading the Foundation</h2>
     </div>
   </div>
-  <div class="slider" role="region" aria-label="Foundation leaders, in order of hierarchy">
-    <div class="slide-track" id="slideTrack"><figure class="leader" style="margin-top:0;margin-bottom:0"><div class="ph"><img src="assets/img/leader-patron.jpg" alt="Portrait of the Patron"></div><h3>Patron</h3></figure><figure class="leader" style="margin-top:0;margin-bottom:0"><div class="ph"><img src="assets/img/leader-president.jpg" alt="Portrait of the President"></div><h3>President</h3></figure><figure class="leader" style="margin-top:0;margin-bottom:0"><div class="ph"><img src="assets/img/leader-founder.jpg" alt="Portrait of the Founder and Managing Director"></div><h3>Founder and Managing Director</h3></figure><figure class="leader" style="margin-top:0;margin-bottom:0"><div class="ph"><img src="assets/img/leader-secretary.jpg" alt="Portrait of the General Secretary"></div><h3>General Secretary</h3></figure><figure class="leader" style="margin-top:0;margin-bottom:0"><div class="ph"><img src="assets/img/leader-director.jpg" alt="Portrait of the Director (Head of Programs)"></div><h3>Director (Head of Programs)</h3></figure></div>
+  <div class="slider" role="region" aria-label="Foundation leaders" aria-describedby="leaderSliderHelp" tabindex="0">
+    <div class="slide-track">
+      <figure class="leader"><div class="ph"><img src="assets/img/leader-patron.jpg" alt="Portrait of the Patron"></div><figcaption><h3>Patron</h3></figcaption></figure>
+      <figure class="leader"><div class="ph"><img src="assets/img/leader-president.jpg" alt="Portrait of the President"></div><figcaption><h3>President</h3></figcaption></figure>
+      <figure class="leader"><div class="ph"><img src="assets/img/leader-founder.jpg" alt="Portrait of the Founder and Managing Director"></div><figcaption><h3>Founder and Managing Director</h3></figcaption></figure>
+      <figure class="leader"><div class="ph"><img src="assets/img/leader-secretary.jpg" alt="Portrait of the General Secretary"></div><figcaption><h3>General Secretary</h3></figcaption></figure>
+      <figure class="leader"><div class="ph"><img src="assets/img/leader-director.jpg" alt="Portrait of the Director (Head of Programs)"></div><figcaption><h3>Director (Head of Programs)</h3></figcaption></figure>
+    </div>
   </div>
-  <p class="slide-note">Hover to pause · shown in order of hierarchy</p>
+  <p class="slide-note" id="leaderSliderHelp">Use the left and right arrow keys or swipe to see all leaders.</p>
 </section>
 
 <section class="sec-soft">
@@ -86,16 +92,16 @@
       <p>We Feel Your Pain Global Foundation operates through a centrally coordinated National Secretariat responsible for the organization's administration, leadership coordination, programs and institutional chapters across Ghana.</p>
     </div>
     <div class="reveal">
-      <div class="card" style="background:var(--soft);border-color:transparent">
+      <div class="card leadership-note-card">
         <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 21V5l8-2 8 2v16"/><path d="M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4"/></svg></div>
-        <p style="color:var(--ink)">While the Foundation is working towards establishing its permanent national headquarters, its administrative operations are currently coordinated through its designated administrative base.</p>
-        <p style="color:var(--ink)">Our commitment to serving vulnerable individuals and communities remains our priority, irrespective of our physical office location.</p>
-        <p style="margin:0;font:800 1.1rem var(--font-head);color:var(--green)">Together, changing lives, restoring hope.</p>
+        <p>While the Foundation is working towards establishing its permanent national headquarters, its administrative operations are currently coordinated through its designated administrative base.</p>
+        <p>Our commitment to serving vulnerable individuals and communities remains our priority, irrespective of our physical office location.</p>
+        <p class="motto">Together, changing lives, restoring hope.</p>
       </div>
     </div>
   </div>
 </section>
-<section style="padding-top:0">
+<section class="section-top-0">
   <div class="wrap">
     <div class="band reveal">
       <div>
@@ -113,9 +119,21 @@
     <div class="foot-grid">
       <div>
         <span class="logo-chip"><img src="assets/img/logo.png" alt="We Feel Your Pain Global Foundation logo"></span>
-        <p><strong style="color:#fff">We Feel Your Pain Global Foundation</strong></p>
+        <p><strong>We Feel Your Pain Global Foundation</strong></p>
         <p>Ghana</p>
         <p>Together, Changing Lives, Restoring Hope.</p>
+        <div class="foot-contact-margin">
+          <div class="media-handle-margin">SOCIAL MEDIA HANDLES</div>
+          <dl class="foot-social-list">
+            <div><dt>Contact</dt><dd><a href="tel:0249911037">0249911037</a></dd></div>
+            <div><dt>Official email</dt><dd><a href="mailto:wefeelyourpainglobalfoundation@gmail.com">wefeelyourpainglobalfoundation@gmail.com</a></dd></div>
+            <div><dt>Facebook Page</dt><dd><a href="https://www.facebook.com/profile.php?id=61554926639100">https://www.facebook.com/profile.php?id=61554926639100</a></dd></div>
+            <div><dt>Instagram Page</dt><dd><a href="https://www.instagram.com/wefeelyourpainglobalfoundation?dlrf=MmNpY3BqZWszOTRq">https://www.instagram.com/wefeelyourpainglobalfoundation?dlrf=MmNpY3BqZWszOTRq</a></dd></div>
+            <div><dt>Twitter Page</dt><dd><a href="https://x.com/wefeelyourpain2?s=11">https://x.com/wefeelyourpain2?s=11</a></dd></div>
+            <div><dt>TikTok Page</dt><dd><a href="https://www.tiktok.com/@wefeelyourpainglobal_fdn?_r=1&_t=ZS-9BOd5cMT5RU">https://www.tiktok.com/@wefeelyourpainglobal_fdn?_r=1&_t=ZS-9BOd5cMT5RU</a></dd></div>
+            <div><dt>YouTube Page</dt><dd><a href="https://youtube.com/@wefeelyourpainglobalfoundation?si=yfF0DOlCCEgHkqkL">https://youtube.com/@wefeelyourpainglobalfoundation?si=yfF0DOlCCEgHkqkL</a></dd></div>
+          </dl>
+        </div>
       </div>
       <div>
         <h4>Explore</h4>
@@ -144,28 +162,6 @@
           <div><dt>Headquarters</dt><dd>Permanent headquarters to be established</dd></div>
           <div><dt>Administrative status</dt><dd>Temporarily coordinated from Ghana</dd></div>
           <div><dt>Chapters</dt><dd>COHK, UPSA, KNUST and others as established</dd></div>
-          <div><dt>Contact</dt><dd><a href="tel:0249911037">0249911037</a></dd></div>
-          <div><dt>Official email</dt><dd><a href="mailto:wefeelyourpainglobalfoundation@gmail.com">wefeelyourpainglobalfoundation@gmail.com</a></dd></div>
-          <div>
-            <dt>Facebook Page</dt>
-            <dd><a href="https://www.facebook.com/profile.php?id=61554926639100">https://www.facebook.com/profile.php?id=61554926639100</a></dd>
-          </div>  
-          <div>
-            <dt>Instagram Page</dt>
-            <dd><a href="https://www.instagram.com/wefeelyourpainglobalfoundation?dlrf=MmNpY3BqZWszOTRq">https://www.instagram.com/wefeelyourpainglobalfoundation?dlrf=MmNpY3BqZWszOTRq</a></dd>
-          </div>
-          <div>
-            <dt>Twitter Page</dt>
-            <dd><a href="https://x.com/wefeelyourpain2?s=11">https://x.com/wefeelyourpain2?s=11</a></dd>
-          </div>
-          <div>
-            <dt>TikTok Page</dt>
-            <dd><a href="https://www.tiktok.com/@wefeelyourpainglobal_fdn?_r=1&_t=ZS-9BOd5cMT5RU">https://www.tiktok.com/@wefeelyourpainglobal_fdn?_r=1&_t=ZS-9BOd5cMT5RU</a></dd>
-          </div>
-          <div>
-            <dt>YouTube Page</dt>
-            <dd><a href="https://youtube.com/@wefeelyourpainglobalfoundation?si=yfF0DOlCCEgHkqkL">https://youtube.com/@wefeelyourpainglobalfoundation?si=yfF0DOlCCEgHkqkL</a></dd>
-          </div>  
         </dl>
       </div>
     </div>
